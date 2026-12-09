@@ -8,7 +8,7 @@ Public download of the current **涵涵跳跳跳 / MyJumper** Android build.
 2. Open the file on your Android phone.
 3. Allow installs from this source if prompted.
 
-**Updated:** 2026-12-08 — rebuild from current revamp (menu idle / road hero, style02 HUD, etc.).
+**Updated:** 2026-12-09 — five stages, STAGE HUD, height/coin scoring, high-score name entry.
 
 Raw download: https://github.com/vvimix/MyJumper-Release/raw/main/app-release.apk
 
