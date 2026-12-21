@@ -8,7 +8,7 @@ Public download of the current **涵涵跳跳跳 / MyJumper** Android build.
 2. Open the file on your Android phone.
 3. Allow installs from this source if prompted.
 
-**Updated:** 2026-12-16 — Ancient Cloud Dragon boss fight (style02 art, 涵涵死光 beam label), five stages, scoring, name entry.
+**Updated:** 2026-12-21 — boss fight crash/gem/audio fixes, trimmed music loop, five stages, scoring, name entry.
 
 Raw download: https://github.com/vvimix/MyJumper-Release/raw/main/app-release.apk
 
