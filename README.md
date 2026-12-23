@@ -8,7 +8,7 @@ Public download of the current **涵涵跳跳跳 / MyJumper** Android build.
 2. Open the file on your Android phone.
 3. Allow installs from this source if prompted.
 
-**Updated:** 2026-12-23 — Node multiplayer for the climb and dragon boss, plus HOST / JOIN on the menu. Play stays single-player.
+**Updated:** 2026-12-23 — HOST / JOIN ask for the server IP and port. The public default is `18.236.155.118` port `18787`, and every server path is under `/myjump`. Play stays single-player.
 
 Raw download: https://github.com/vvimix/MyJumper-Release/raw/main/app-release.apk
 
