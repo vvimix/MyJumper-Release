@@ -8,7 +8,7 @@ Public download of the current **涵涵跳跳跳 / MyJumper** Android build.
 2. Open the file on your Android phone.
 3. Allow installs from this source if prompted.
 
-**Updated:** 2026-12-24 — HOST can start a shared boss fight. The public default is `18.236.155.118` port `80`, and every server path is under `/myjump`. Play stays single-player.
+**Updated:** 2026-12-24 — Game Room wait: JOIN shows the room board, players can send CHEER, TEASE, or GG, and GAME OVER stays in the room to watch. The public default is `18.236.155.118` port `80`, and every server path is under `/myjump`. Play stays single-player.
 
 Raw download: https://github.com/vvimix/MyJumper-Release/raw/main/app-release.apk
 
